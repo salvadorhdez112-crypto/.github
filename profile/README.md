@@ -1,5 +1,4 @@
-## Hi there 👋
-
+## Comprendiendo la sintaxis de búsqueda de código en GitHub
 <!--
 **salvadorhdez112-crypto/.github** is a ✨ _special_ ✨ repository because its `profile/README.md` (this file) appears on your GitHub profile.
 
